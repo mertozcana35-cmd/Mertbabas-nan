@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <title>Oxygen 2.0 Checker</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="shortcut icon" href="../assets/img/oxygen.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700">
+<link href="../assets/plugins/global/plugins.bundle.css" rel="stylesheet" type="text/css">
+<link href="../assets/css/style.bundle.css" rel="stylesheet" type="text/css">
+<link href="../assets/plugins/custom/datatables/datatables.bundle.css" rel="stylesheet" type="text/css">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FS8GGP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<script>
+    (function(d, w, c) {
+        w.ChatraID = 'z9yr4NYgji5tiHEp8';
+        var s = d.createElement('script');
+        w[c] = w[c] || function() {
+            (w[c].q = w[c].q || []).push(arguments);
+        };
+        s.async = true;
+        s.src = '/chatra.js';
+        if (d.head) d.head.appendChild(s);
+    })(document, window, 'Chatra');
+</script>
+<script>
+    document.documentElement.setAttribute("data-bs-theme", "dark");
+
+    document.addEventListener('keydown', event => {
+        if (event.ctrlKey && event.key === 'u') {
+            event.preventDefault();
+            toastr.error("Güvenlik için CTRL + U tuşu engellenmiştir.");
+        }
+        if (event.ctrlKey && event.key === 's') {
+            event.preventDefault();
+            toastr.error("Güvenlik için CTRL + S tuşu engellenmiştir.");
+        }
+        if (event.key === 'F12') {
+            event.preventDefault();
+            toastr.error("Güvenlik için F12 tuşu engellenmiştir.");
+        }
+
+    });
+
+    if (window.history.replaceState) {
+        window.history.replaceState(null, null, window.location.href);
+    }
+
+    // Maksimum çalışma süresini 30 dakika (1800000 milisaniye) olarak ayarlayın
+    const max_execution_time = 1800000;
+
+    // Başlangıç zamanını kaydedin
+    let start_time = Date.now();
+
+    // Javascript onayı için fonksiyon oluşturun
+    function confirmExecution() {
+        let confirmed = confirm("30 dakika boyunca herhangi bir işlem yapılmadı. Devam etmek istiyor musunuz?");
+        if (confirmed) {
+            // Kullanıcı devam etmek istiyor, başlangıç zamanını güncelleyin
+            start_time = Date.now();
+        } else {
+            // Kullanıcı devam etmek istemiyor, scripti durdurun
+            clearInterval(interval_id);
+            window.location = '/logout/';
+        }
+    }
+
+    // 30 dakikada bir javascript onayı isteyen fonksiyon
+    function checkExecution() {
+        if (Date.now() - start_time >= max_execution_time) {
+            // Maksimum çalışma süresi aşıldı, javascript onayı isteyin
+            confirmExecution();
+        }
+    }
+
+    // İlk kontrolü yapın
+    checkExecution();
+
+    // 30 dakikada bir kontrol yapmak için setInterval kullanın
+    const interval_id = setInterval(checkExecution, max_execution_time);
+</script>
+<script src="../assets/plugins/global/plugins.bundle.js"></script>
+<script src="../assets/js/scripts.bundle.js"></script>    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" crossorigin="anonymous">
+        <link rel="stylesheet" type="text/css" href="../snowfall/dist/css/snowfall.css">
+        <style>
+    #matrix {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        background: black;
+        opacity: 0.3;
+        pointer-events: none;
+    }
+    
+</style>
+<style>
+.login-logo {
+  display: block;
+  margin: 0 auto 30px auto;
+  width: 300px; /* İstersen değiştir */
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.5)); /* Hafif parlak gölge */
+  
+  /* Eğiklik efekti */
+  transform: skew(-8deg); /* -10 derece soldan sağa eğim, pozitif veya negatif ile oynayabilirsin */
+  
+  /* Eğiklikte bozulmayı azaltmak için */
+  transform-origin: center;
+}
+</style>
+
+</head>
+
+<snowfall>
+    <!-- @link https://emojikopieren.de/ -->
+    <!-- Add inside the flakes, whatever you like. -->
+    <snowflake><span>❄</span>️️</snowflake>
+    <!--<snowflake><span>🍂</span>️️</snowflake> -->
+    <snowflake><span>🇺🇸</span>️️</snowflake>
+    <snowflake><span>🥷</span>️️</snowflake>
+    <snowflake><span>🕋</span>️️</snowflake>
+    <snowflake><span>🌟</span>️</snowflake>
+    <snowflake><span>🎄</span>️️</snowflake>
+    <snowflake><span>🎅</span>️️</snowflake>
+    <snowflake><span>🎁​</span>️️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/snowflake.png">️</snowflake>​
+    <snowflake><img src="../snowfall/dist/img/christmas-tree_1f384.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/christmas-tree_1f384.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/christmas-tree_1f384.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/christmas-tree_1f384.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/christmas-tree_1f384.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/christmas-tree_1f384.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/christmas-tree_1f384.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/christmas-tree_1f384.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/christmas-tree_1f384.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/christmas-tree_1f384.png">️</snowflake>
+    <snowflake><img src="../snowfall/dist/img/christmas-tree_1f384.png">️</snowflake>
+</snowfall>
+
+<body id="kt_body" class="auth-bg">
+    <canvas id="matrix"></canvas>
+    <div class="d-flex flex-column flex-root">
+        <div class="d-flex flex-column flex-lg-row flex-column-fluid">
+            <div class="d-flex flex-column flex-column-fluid flex-center w-lg-50 p-10">
+                <div class="d-flex justify-content-between flex-column-fluid flex-column w-100 mw-450px">
+                    <div class="d-flex flex-stack py-2">
+                        <div class="me-2">
+                        </div>
+                    </div>
+                    <div class="py-20">
+
+                        <form class="form w-100" novalidate="novalidate" id="kt_sign_up_form" action="index.html#">
+
+                            <div class="card-body">
+                               
+                                <div class="text-start mb-10">
+                                    <center><img src="../assets/img/oxygen2.png" class="login-logo" width="300"></center>
+                                    <center><h1 class="text-dark mb-3 fs-3x" data-kt-translate="sign-in-title">
+                                        Giriş Yap
+                                    </h1>
+                                    <div class="text-gray-400 fw-semibold fs-6" data-kt-translate="general-desc">
+                                        Sistemlerimize erişmek için giriş yapınız.
+                                    </div></center>
+                                </div>
+                                
+
+                                <div class="fv-row mb-8">
+                                    <input type="email" placeholder="E-Mail Adresi" name="email" autocomplete="off" data-kt-translate="sign-in-input-email" class="form-control form-control-solid" />
+                                </div>
+
+                                <div class="position-relative mb-5" data-kt-password-meter="true">
+                                    <input type="password" id="password" placeholder="Şifre" name="password" autocomplete="off" data-kt-translate="sign-in-input-password" class="form-control form-control-solid" />
+                                    <span class="btn btn-sm btn-icon position-absolute translate-middle top-50 end-0 me-n2" data-kt-password-meter-control="visibility">
+                                        <i class="ki-duotone ki-eye-slash fs-1"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span></i>
+                                        <i class="ki-duotone ki-eye d-none fs-1"><span class="path1"></span><span class="path2"></span><span class="path3"></span></i>
+                                    </span>
+
+                                </div>
+
+                                <div class="d-flex flex-stack float-left flex-wrap gap-3 fs-base fw-semibold mb-10">
+                                    <div>
+                                    </div>
+                                    <a href="../forget-password.html" class="link-primary" data-kt-translate="sign-in-forgot-password">
+                                        Şifremi Unuttum
+                                    </a>
+                                </div>
+                                
+
+                                <div class="d-flex flex-stack">
+                                    <button id="kt_sign_up_submit" onclick="textChanger();" class="btn btn-success me-2 flex-shrink-0 form-control">
+                                        <span class="indicator-label" data-kt-translate="sign-in-submit">
+                                            <i class="fa fa-sign-in"></i>&nbsp; <span id="loginText">Giriş Yap</span>
+                                        </span>
+                                    </button>
+                                </div>
+                                <br>
+                                <div class="d-flex flex-stack">
+                                        <button type="button" onclick="window.location = 'https://t.me/oxygenpanel2'"  class="btn btn-primary form-control"><i class="fab fs-2 fa-telegram"></i> Telegram</button>
+                                        &nbsp;&nbsp;
+                                        
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <center>
+                    <div class="m-0">
+                            <span class="text-gray-400 fw-bold fs-5 me-2" data-kt-translate="sign-in-head-desc">
+                            Henüz Üye Değilsen,
+                            </span>
+                            <a href="../register.html" class="link-primary fw-bold fs-5" data-kt-translate="sign-in-head-link">
+                            Kaydol!
+                            </a>
+                    </div>
+                    </center>
+
+                   
+                            <script>
+                                function deleteAllCookies() {
+                                    var cookies = document.cookie.split(";");
+
+                                    for (var i = 0; i < cookies.length; i++) {
+                                        var cookie = cookies[i];
+                                        var eqPos = cookie.indexOf("=");
+                                        var name = eqPos > -1 ? cookie.substr(0, eqPos) : cookie;
+                                        document.cookie = name + "=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/";
+                                    }
+
+                                    // Sayfayı yenile
+                                    location.reload();
+                                }
+                            </script>
+                           
+    <script>
+        function textChanger() {
+            var loginText = document.getElementById('loginText');
+
+            setTimeout(() => loginText.innerText = "Bekleyin", 100);
+
+            setTimeout(() => loginText.innerText = "Giriş Yap", 500);
+        }
+    </script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../assets/plugins/global/plugins.bundle.js"></script>
+    <script src="../assets/js/scripts.bundle.js"></script>
+    <script src="../assets/js/custom/authentication/sign-in/i18n.js"></script>
+    <script src="../assets/js/custom/authentication/sign-in/general.js"></script>
+    <script src="../assets/js/custom/login.js"></script>
+<script>
+    var c = document.getElementById("matrix");
+    var ctx = c.getContext("2d");
+
+    c.height = window.innerHeight;
+    c.width = window.innerWidth;
+
+    var matrix = "アカサタナハマヤラワ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    matrix = matrix.split("");
+
+    var font_size = 14;
+    var columns = c.width / font_size;
+    var drops = [];
+    for (var x = 0; x < columns; x++) drops[x] = 1;
+
+    function draw() {
+        ctx.fillStyle = "rgba(0, 0, 0, 0.05)";
+        ctx.fillRect(0, 0, c.width, c.height);
+        ctx.fillStyle = "#888888";
+        ctx.font = font_size + "px monospace";
+        for (var i = 0; i < drops.length; i++) {
+            var text = matrix[Math.floor(Math.random() * matrix.length)];
+            ctx.fillText(text, i * font_size, drops[i] * font_size);
+
+            if (drops[i] * font_size > c.height && Math.random() > 0.975)
+                drops[i] = 0;
+
+            drops[i]++;
+        }
+    }
+
+    setInterval(draw, 35);
+</script>
+
+</body>
+
+</html>
